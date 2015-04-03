@@ -32,7 +32,7 @@ If you set `idElem`, pass key for the value to be set in `idElem`
     <input id='greet' name='greet'>
 ```
 ```Javascript
-    $('#greet').
+    $('#greet').autocomplete(
         url,            // URL returning out example JSON
         'name',         // field to display and search
         $('#greet_id'), // Element to set id in
